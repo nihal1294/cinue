@@ -4,7 +4,13 @@
   "type": "module",
   "scripts": { "build": "astro build", "dev": "astro dev" },
   "dependencies": {
-    "@astrojs/starlight": "0.43.1",
-    "astro": "7.4.12"
+    "@astrojs/starlight": "0.43.4",
+    "astro": "7.5.4"
+  },
+  "overrides": {
+    "svgo@4.1.0": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    }
   }
 }
